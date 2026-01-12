@@ -1,6 +1,6 @@
-# 🇮🇩 Indonesian Hate Speech Detection using IndoBERT
+# Indonesian Hate Speech Detection using IndoBERT (Accuracy 87.36%)
 
-[![Python](https://img.shields.io/badge/Python-3.x%2B-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.x-blue?style=flat&logo=python)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)](https://pytorch.org/)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-yellow)](https://huggingface.co/)
 [![Google Colab](https://img.shields.io/badge/Colab-Notebook-orange)](https://colab.research.google.com/)
@@ -9,8 +9,6 @@
 This project aims to detect **Hate Speech** in Indonesian social media comments using **Deep Learning**. We utilize **IndoBERT** (`indobenchmark/indobert-base-p1`), a BERT model pre-trained specifically on the Indonesian language dataset. The model is fine-tuned to classify text into two categories:
 1.  **Non-Hate Speech (0)**
 2.  **Hate Speech (1)**
-
-This project is part of a Final Year Project (Tugas Akhir) focusing on Natural Language Processing (NLP).
 
 ### 📂 Dataset
 The dataset used in this project is the **"Indonesian Abusive and Hate Speech Twitter Text"** (Ibrohim & Budi, 2019).
