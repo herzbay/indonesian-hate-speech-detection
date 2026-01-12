@@ -40,4 +40,6 @@ The dataset used in this project is the **"Indonesian Abusive and Hate Speech Tw
 * **Dataset:** Ibrohim, M.O., & Budi, I. (2019). Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter.
 
 ---
-**Created by Muhammad Arif Rahmat - 2025**
+<p align="center">
+  made with love by <b>HERZBAY</b> for this life
+</p>
